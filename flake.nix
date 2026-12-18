@@ -72,7 +72,6 @@
           "spotify"
           "rectangle"
           "wispr-flow"
-          "zed"
         ];
       };
 
