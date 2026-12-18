@@ -72,6 +72,7 @@
           "spotify"
           "rectangle"
           "wispr-flow"
+          "grok-build"
         ];
       };
 
