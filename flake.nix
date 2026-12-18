@@ -30,6 +30,7 @@
         pkgs.temurin-bin-27
         (pkgs.maven.override { jdk_headless = pkgs.temurin-bin-27; })
         pkgs.kubernetes-helm
+        pkgs.go_1_27
         pkgs.cargo pkgs.rustc pkgs.rustfmt pkgs.rust-analyzer
       ];
 
